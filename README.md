@@ -1,4 +1,4 @@
-# demo-django — Parte 5
+# demo-django — Parte 6
 
 - **Nome:** Barbara Rodrigues Mateus
 - **Matrícula:** 20.2.4185
@@ -7,6 +7,6 @@
 
 ## Sistema em execução
 
-![Página inicial](docs/img/home-parte5.png)
+![Página inicial](docs/img/home-parte6.png)
 
-![Painel admin](docs/img/admin-parte5.png)
+![Painel admin](docs/img/admin-parte6.png)
