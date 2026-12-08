@@ -7,6 +7,6 @@
 
 ## Sistema em execução
 
-![Página inicial](docs/img/home-parte6.png)
+![Página inicial](docs/img/parte6-home.png)
 
-![Painel admin](docs/img/admin-parte6.png)
+![Painel admin](docs/img/parte6-admin.png)
