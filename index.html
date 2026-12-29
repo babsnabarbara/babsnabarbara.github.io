@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br" class="scroll-smooth">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,14 +13,18 @@
     <nav class="max-w-5xl mx-auto flex items-center justify-between px-6 py-4">
       <a href="#topo" class="text-lg font-bold text-rose-700 tracking-wide">BRM</a>
       <ul class="hidden md:flex gap-8 text-sm font-semibold text-rose-800">
-        <li><a href="#sobre" class="hover:text-rose-500 transition">Sobre</a></li>
-        <li><a href="#formacao" class="hover:text-rose-500 transition">Formação</a></li>
-        <li><a href="#experiencia" class="hover:text-rose-500 transition">Experiência</a></li>
-        <li><a href="#artigo" class="hover:text-rose-500 transition">Artigo</a></li>
+        <li><a href="#sobre" class="hover:text-rose-500 transition" data-en="About">Sobre</a></li>
+        <li><a href="#formacao" class="hover:text-rose-500 transition" data-en="Education">Formação</a></li>
+        <li><a href="#experiencia" class="hover:text-rose-500 transition" data-en="Experience">Experiência</a></li>
+        <li><a href="#projetos" class="hover:text-rose-500 transition" data-en="Projects">Projetos</a></li>
+        <li><a href="#artigo" class="hover:text-rose-500 transition" data-en="Paper">Artigo</a></li>
         <li><a href="#skills" class="hover:text-rose-500 transition">Skills</a></li>
-        <li><a href="#contato" class="hover:text-rose-500 transition">Contato</a></li>
+        <li><a href="#contato" class="hover:text-rose-500 transition" data-en="Contact">Contato</a></li>
       </ul>
-      <a href="#contato" class="hidden md:inline-block bg-rose-600 text-white text-sm font-semibold px-4 py-2 rounded-full hover:bg-rose-700 transition">Falar comigo</a>
+      <div class="flex items-center gap-3">
+      <button id="lang" type="button" class="border-2 border-rose-300 text-rose-700 text-sm font-semibold px-3 py-1.5 rounded-full hover:bg-rose-100 transition" aria-label="View in English">EN</button>
+      <a href="#contato" class="hidden md:inline-block bg-rose-600 text-white text-sm font-semibold px-4 py-2 rounded-full hover:bg-rose-700 transition" data-en="Get in touch">Falar comigo</a>
+      </div>
     </nav>
   </header>
 
@@ -33,15 +37,15 @@
       <img src="https://github.com/babsnabarbara.png" alt="Foto de Bárbara Rodrigues Mateus"
            class="w-44 h-44 rounded-full object-cover border-4 border-white shadow-xl shadow-rose-300/60 ring-4 ring-rose-300">
       <div class="text-center md:text-left">
-        <p class="uppercase tracking-widest text-rose-600 font-semibold text-sm mb-2">Ciência da Computação · UFOP</p>
+        <p class="uppercase tracking-widest text-rose-600 font-semibold text-sm mb-2" data-en="Computer Science · UFOP, Brazil">Ciência da Computação · UFOP</p>
         <h1 class="text-4xl md:text-5xl font-extrabold text-rose-900 leading-tight">Bárbara Rodrigues Mateus</h1>
-        <p class="mt-4 text-rose-800 text-lg max-w-xl">
-          Dados, nuvem e simulação de redes veiculares. Pesquisa aplicada em cidades inteligentes,
-          experiência prática com AWS e uma publicação internacional na IEEE.
+        <p class="mt-4 text-rose-800 text-lg max-w-xl" data-en="Data engineering and generative AI. Pipelines with Python, Airflow and Docker, research in smart cities, and a first-author paper published by IEEE.">
+          Engenharia de dados e IA generativa. Pipelines com Python, Airflow e Docker,
+          pesquisa em cidades inteligentes e artigo publicado no IEEE como primeira autora.
         </p>
         <div class="mt-8 flex flex-wrap justify-center md:justify-start gap-4">
-          <a href="#artigo" class="bg-rose-600 text-white font-semibold px-6 py-3 rounded-full shadow-lg shadow-rose-400/40 hover:bg-rose-700 hover:-translate-y-0.5 transition">Ver artigo publicado</a>
-          <a href="#contato" class="bg-white text-rose-700 font-semibold px-6 py-3 rounded-full border-2 border-rose-300 hover:bg-rose-100 transition">Entrar em contato</a>
+          <a href="#artigo" class="bg-rose-600 text-white font-semibold px-6 py-3 rounded-full shadow-lg shadow-rose-400/40 hover:bg-rose-700 hover:-translate-y-0.5 transition" data-en="Read the paper">Ver artigo publicado</a>
+          <a href="#contato" class="bg-white text-rose-700 font-semibold px-6 py-3 rounded-full border-2 border-rose-300 hover:bg-rose-100 transition" data-en="Contact me">Entrar em contato</a>
         </div>
       </div>
     </div>
@@ -52,72 +56,73 @@
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
       <div class="bg-white rounded-2xl shadow-md shadow-rose-200/70 p-5 text-center">
         <p class="text-2xl font-extrabold text-rose-600">1</p>
-        <p class="text-xs font-semibold text-rose-800 mt-1">Artigo IEEE publicado</p>
+        <p class="text-xs font-semibold text-rose-800 mt-1" data-en="Published IEEE paper">Artigo IEEE publicado</p>
       </div>
       <div class="bg-white rounded-2xl shadow-md shadow-rose-200/70 p-5 text-center">
-        <p class="text-2xl font-extrabold text-rose-600">2+ anos</p>
-        <p class="text-xs font-semibold text-rose-800 mt-1">Pesquisa em redes veiculares</p>
+        <p class="text-2xl font-extrabold text-rose-600" data-en="4 years">4 anos</p>
+        <p class="text-xs font-semibold text-rose-800 mt-1" data-en="Research in vehicular networks">Pesquisa em redes veiculares</p>
       </div>
       <div class="bg-white rounded-2xl shadow-md shadow-rose-200/70 p-5 text-center">
-        <p class="text-2xl font-extrabold text-rose-600">4.800</p>
-        <p class="text-xs font-semibold text-rose-800 mt-1">Simulações executadas</p>
+        <p class="text-2xl font-extrabold text-rose-600" data-en="4,800">4.800</p>
+        <p class="text-xs font-semibold text-rose-800 mt-1" data-en="Simulations run">Simulações executadas</p>
       </div>
       <div class="bg-white rounded-2xl shadow-md shadow-rose-200/70 p-5 text-center">
         <p class="text-2xl font-extrabold text-rose-600">🇦🇹</p>
-        <p class="text-xs font-semibold text-rose-800 mt-1">Intercâmbio na Áustria</p>
+        <p class="text-xs font-semibold text-rose-800 mt-1" data-en="Exchange in Austria">Intercâmbio na Áustria</p>
       </div>
     </div>
   </section>
 
   <!-- SOBRE -->
   <section id="sobre" class="max-w-5xl mx-auto px-6 py-24">
-    <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest">Sobre mim</span>
-    <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-6">Quem é Bárbara</h2>
-    <p class="text-rose-800 leading-relaxed max-w-3xl">
-      Sou estudante de Ciência da Computação na Universidade Federal de Ouro Preto (UFOP), com mais de dois anos
-      de pesquisa aplicada em redes veiculares e cidades inteligentes, além de experiência prática com AWS (S3, EC2)
-      em ambiente corporativo. Sou autora de um artigo publicado na conferência internacional <span class="font-semibold text-rose-600">IEEE DCOSS-IoT 2024</span>,
-      usando Python, SUMO e TraCI em simulações de redes veiculares. Tive experiência acadêmica internacional na Áustria
-      e hoje busco uma posição de estágio em Engenharia de Dados para aplicar tudo que aprendi em Python, SQL,
-      pipelines de dados e infraestrutura em nuvem.
+    <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest" data-en="About me">Sobre mim</span>
+    <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-6" data-en="Who is Bárbara">Quem é Bárbara</h2>
+    <p class="text-rose-800 leading-relaxed max-w-3xl" data-en="I completed my Computer Science degree at the Federal University of Ouro Preto (UFOP), in Brazil, in December 2026, with formal conferral coming soon. I am the first author of a paper published at <span class=&quot;font-semibold text-rose-600&quot;>IEEE DCOSS-IoT 2024</span> and extended that research in my thesis, graded 10/10, with 4,800 traffic simulations and a genetic algorithm. I spent five months in Austria on a scholarship, studying Industrial Data Science, and completed a training internship in Data Science and AWS. I am looking for a junior or trainee role in data engineering, in Brazil or abroad, and I also study cloud, DevOps and generative AI.">
+      Concluí Ciência da Computação na Universidade Federal de Ouro Preto (UFOP) em dezembro de 2026, com colação
+      de grau em breve. Sou primeira autora de um artigo publicado no <span class="font-semibold text-rose-600">IEEE DCOSS-IoT 2024</span>
+      e ampliei essa pesquisa no meu TCC, aprovado com nota 10, com 4.800 simulações de tráfego e um algoritmo genético.
+      Passei cinco meses na Áustria com bolsa, estudando Industrial Data Science, e fiz um estágio de formação em
+      Data Science e AWS. Busco vaga júnior ou trainee em engenharia de dados, no Brasil ou no exterior, e também
+      estudo cloud, DevOps e IA generativa.
     </p>
 
     <div class="mt-10 flex flex-wrap gap-3">
-      <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full">Redes veiculares</span>
-      <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full">Cidades inteligentes</span>
-      <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full">Simulação SUMO/TraCI</span>
+      <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full" data-en="Data engineering">Engenharia de dados</span>
+      <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full" data-en="Smart cities">Cidades inteligentes</span>
+      <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full" data-en="Generative AI">IA generativa</span>
       <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full">Cloud &amp; AWS</span>
-      <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full">Inglês avançado</span>
+      <span class="bg-rose-100 text-rose-700 text-sm font-semibold px-4 py-2 rounded-full" data-en="Advanced English">Inglês avançado</span>
     </div>
   </section>
 
   <!-- FORMAÇÃO -->
   <section id="formacao" class="bg-white border-y border-rose-100">
     <div class="max-w-5xl mx-auto px-6 py-24">
-      <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest">Trajetória</span>
-      <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-12">Formação acadêmica</h2>
+      <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest" data-en="Background">Trajetória</span>
+      <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-12" data-en="Education">Formação acadêmica</h2>
 
       <ol class="relative border-l-4 border-rose-200 ml-3 space-y-12">
 
         <li class="ml-8">
           <span class="absolute -left-[11px] flex items-center justify-center w-5 h-5 bg-rose-500 rounded-full ring-4 ring-white"></span>
-          <p class="text-sm font-semibold text-rose-500">2021 — Atual</p>
-          <h3 class="text-lg font-bold text-rose-900 mt-1">Bacharelado em Ciência da Computação</h3>
-          <p class="text-rose-700">Universidade Federal de Ouro Preto (UFOP)</p>
+          <p class="text-sm font-semibold text-rose-500" data-en="2021 — 2026">2021 — 2026</p>
+          <h3 class="text-lg font-bold text-rose-900 mt-1" data-en="Bachelor's Degree in Computer Science">Bacharelado em Ciência da Computação</h3>
+          <p class="text-rose-700" data-en="Federal University of Ouro Preto (UFOP), Brazil">Universidade Federal de Ouro Preto (UFOP)</p>
+          <p class="text-rose-600 text-sm mt-1" data-en="Completed in December 2026, with formal conferral coming soon. Thesis graded 10/10.">Curso concluído em dezembro de 2026, com colação de grau em breve. TCC aprovado com nota 10.</p>
         </li>
 
         <li class="ml-8">
           <span class="absolute -left-[11px] flex items-center justify-center w-5 h-5 bg-rose-500 rounded-full ring-4 ring-white"></span>
-          <p class="text-sm font-semibold text-rose-500">Set 2025 — Mar 2026</p>
-          <h3 class="text-lg font-bold text-rose-900 mt-1">Intercâmbio em Industrial Data Science</h3>
-          <p class="text-rose-700">Montanuniversität Leoben, Áustria</p>
-          <p class="text-rose-600 text-sm mt-1">Disciplina cursada: Python aplicado a dados.</p>
+          <p class="text-sm font-semibold text-rose-500" data-en="Sep 2025 — Mar 2026">Set 2025 — Mar 2026</p>
+          <h3 class="text-lg font-bold text-rose-900 mt-1" data-en="Exchange in Industrial Data Science">Intercâmbio em Industrial Data Science</h3>
+          <p class="text-rose-700" data-en="Montanuniversität Leoben, Austria">Montanuniversität Leoben, Áustria</p>
+          <p class="text-rose-600 text-sm mt-1" data-en="Five-month scholarship. Coursework in Python programming, data analysis and logistics.">Bolsa de estudos de cinco meses. Disciplinas em programação Python, análise de dados e logística.</p>
         </li>
 
         <li class="ml-8">
           <span class="absolute -left-[11px] flex items-center justify-center w-5 h-5 bg-rose-500 rounded-full ring-4 ring-white"></span>
           <p class="text-sm font-semibold text-rose-500">2017 — 2019</p>
-          <h3 class="text-lg font-bold text-rose-900 mt-1">Técnico em Automação</h3>
+          <h3 class="text-lg font-bold text-rose-900 mt-1" data-en="Technical Course in Automation">Técnico em Automação</h3>
           <p class="text-rose-700">IFMG</p>
         </li>
 
@@ -127,49 +132,77 @@
 
   <!-- EXPERIÊNCIA -->
   <section id="experiencia" class="max-w-5xl mx-auto px-6 py-24">
-    <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest">Trabalho &amp; pesquisa</span>
-    <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-12">Experiência profissional</h2>
+    <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest" data-en="Work &amp; research">Trabalho &amp; pesquisa</span>
+    <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-12" data-en="Experience">Experiência profissional</h2>
 
     <div class="grid md:grid-cols-2 gap-8">
 
       <div class="bg-white rounded-2xl p-8 shadow-md shadow-rose-200/70 hover:-translate-y-1 transition">
         <p class="text-xs font-semibold text-rose-500 uppercase tracking-widest">Nov 2024 — Jan 2025</p>
-        <h3 class="text-xl font-bold text-rose-900 mt-2">Estagiária em Data Science e AWS</h3>
+        <h3 class="text-xl font-bold text-rose-900 mt-2" data-en="Data Science and AWS Intern">Estagiária em Data Science e AWS</h3>
         <p class="text-rose-600 font-semibold mb-4">Compass UOL</p>
         <ul class="text-rose-800 text-sm space-y-2 list-disc list-inside">
-          <li>Uso do Amazon S3 para armazenamento e versionamento de datasets em pipelines de análise.</li>
-          <li>Uso do Amazon EC2 para provisionamento de ambientes de processamento.</li>
-          <li>Aplicação de Data Science com Python em fluxos de computação em nuvem.</li>
-          <li>Experiência prática em ambiente corporativo ágil, com contato direto em arquitetura em nuvem.</li>
+          <li data-en="Paid training internship with weekly hands-on assignments.">Estágio de formação, com bolsa e entregas práticas toda semana.</li>
+          <li data-en="8 courses in Python, SQL, Pandas, statistics, machine learning, Git and AWS.">Trilha de 8 cursos em Python, SQL, Pandas, estatística, machine learning, Git e AWS.</li>
+          <li data-en="Hands-on practice with AWS services, including S3, EC2 and SageMaker.">Prática com serviços da AWS, como S3, EC2 e SageMaker.</li>
+          <li data-en="Scrum routine, with sprints and a Product Owner.">Rotina de Scrum, com sprints e Product Owner.</li>
         </ul>
       </div>
 
       <div class="bg-white rounded-2xl p-8 shadow-md shadow-rose-200/70 hover:-translate-y-1 transition">
-        <p class="text-xs font-semibold text-rose-500 uppercase tracking-widest">Out 2022 — Fev 2025</p>
-        <h3 class="text-xl font-bold text-rose-900 mt-2">Pesquisadora — Redes Veiculares e Cidades Inteligentes</h3>
+        <p class="text-xs font-semibold text-rose-500 uppercase tracking-widest" data-en="Oct 2022 — Dec 2026">Out 2022 — Dez 2026</p>
+        <h3 class="text-xl font-bold text-rose-900 mt-2" data-en="Undergraduate Researcher — Vehicular Networks and Smart Cities">Pesquisadora — Redes Veiculares e Cidades Inteligentes</h3>
         <p class="text-rose-600 font-semibold mb-4">UFOP</p>
         <ul class="text-rose-800 text-sm space-y-2 list-disc list-inside">
-          <li>Coautoria do artigo publicado na IEEE DCOSS-IoT 2024.</li>
-          <li>Expansão do estudo para 5 estratégias de posicionamento de estações de recarga.</li>
-          <li>Grid experimental com 600 simulações por estratégia (8.000 veículos cada).</li>
-          <li>Achado principal: algoritmo genético tem o melhor tempo médio de viagem, com maior custo computacional.</li>
+          <li data-en="First author of an IEEE DCOSS-IoT 2024 paper comparing three strategies.">Primeira autora de artigo no IEEE DCOSS-IoT 2024, que comparou 3 estratégias.</li>
+          <li data-en="Extended the study in my thesis with a genetic algorithm to place charging stations.">Ampliação do estudo no TCC, com algoritmo genético para posicionar estações de recarga.</li>
+          <li data-en="4,800 traffic simulations, each with 8,000 vehicles.">4.800 simulações de tráfego, com 8.000 veículos cada.</li>
+          <li data-en="Key finding: the genetic algorithm gave the shortest distances to charge, but shorter trips and less traffic disruption are conflicting goals.">Achado principal: o algoritmo genético teve as menores distâncias até a recarga, mas encurtar esse caminho e proteger o trânsito são objetivos em conflito.</li>
         </ul>
       </div>
 
     </div>
   </section>
 
+  <!-- PROJETOS -->
+  <section id="projetos" class="bg-white border-y border-rose-100">
+    <div class="max-w-5xl mx-auto px-6 py-24">
+      <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest" data-en="Portfolio">Portfólio</span>
+      <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-12" data-en="Projects">Projetos</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <a href="https://github.com/babsnabarbara/Pipeline-ETL-Dados_Metereologicos" target="_blank" rel="noopener noreferrer" class="block bg-rose-50 rounded-2xl p-8 shadow-md shadow-rose-200/70 hover:-translate-y-1 transition">
+          <h3 class="text-lg font-bold text-rose-900" data-en="Weather data ETL pipeline">Pipeline ETL de dados meteorológicos</h3>
+          <p class="text-rose-800 text-sm mt-3" data-en="Collects weather data every hour, transforms it and loads it into a PostgreSQL database.">Coleta dados do clima de hora em hora, transforma e carrega em um banco PostgreSQL.</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">Airflow</span><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">Docker</span><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">PostgreSQL</span></div>
+        </a>
+
+        <a href="https://github.com/babsnabarbara/chatbox-rag-cardapio" target="_blank" rel="noopener noreferrer" class="block bg-rose-50 rounded-2xl p-8 shadow-md shadow-rose-200/70 hover:-translate-y-1 transition">
+          <h3 class="text-lg font-bold text-rose-900" data-en="RAG chatbot for menus">Chatbot com RAG para cardápios</h3>
+          <p class="text-rose-800 text-sm mt-3" data-en="Reads a restaurant's PDF menu and answers questions, citing the source page.">Lê o cardápio de um restaurante em PDF e responde perguntas, indicando a página de origem.</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">Python</span><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">LangChain</span><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">Gemini</span></div>
+        </a>
+
+        <a href="https://github.com/babsnabarbara/Aleatorio_ao_Evolutivo-Estrategias-Recarga-Veiculos-Eletricos" target="_blank" rel="noopener noreferrer" class="block bg-rose-50 rounded-2xl p-8 shadow-md shadow-rose-200/70 hover:-translate-y-1 transition">
+          <h3 class="text-lg font-bold text-rose-900" data-en="Thesis: where to place charging stations">TCC: onde instalar estações de recarga</h3>
+          <p class="text-rose-800 text-sm mt-3" data-en="Compares four approaches on the road network of Cologne, Germany, using traffic simulation.">Compara 4 abordagens na malha viária de Colônia, na Alemanha, com simulação de tráfego.</p>
+          <div class="mt-5 flex flex-wrap gap-2"><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">SUMO</span><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">NetworkX</span><span class="bg-rose-100 text-rose-700 text-xs font-semibold px-3 py-1 rounded-full">Python</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ARTIGO -->
   <section id="artigo" class="bg-gradient-to-r from-rose-600 to-pink-500">
     <div class="max-w-5xl mx-auto px-6 py-20 text-center text-white">
-      <span class="uppercase tracking-widest text-rose-100 font-semibold text-sm">Publicação científica</span>
+      <span class="uppercase tracking-widest text-rose-100 font-semibold text-sm" data-en="Scientific publication">Publicação científica</span>
       <h2 class="text-3xl font-bold mt-2 mb-4">Strategies for Locating Electric Vehicle Charging Stations in Smart Cities</h2>
-      <p class="max-w-2xl mx-auto text-rose-50">
+      <p class="max-w-2xl mx-auto text-rose-50" data-en="Paper presented at the IEEE DCOSS-IoT 2024 international conference, on strategies for placing electric vehicle charging stations in smart cities, using SUMO/TraCI simulations.">
         Artigo apresentado na conferência internacional IEEE DCOSS-IoT 2024, sobre estratégias de posicionamento
         de estações de recarga de veículos elétricos em cidades inteligentes, com simulações em SUMO/TraCI.
       </p>
       <a href="https://ieeexplore.ieee.org/document/10621538" target="_blank" rel="noopener noreferrer"
-         class="inline-block mt-8 bg-white text-rose-700 font-bold px-8 py-3 rounded-full shadow-lg hover:bg-rose-50 hover:-translate-y-0.5 transition">
+         class="inline-block mt-8 bg-white text-rose-700 font-bold px-8 py-3 rounded-full shadow-lg hover:bg-rose-50 hover:-translate-y-0.5 transition" data-en="Read on IEEE Xplore ↗">
         Ler artigo no IEEE Xplore ↗
       </a>
     </div>
@@ -177,39 +210,39 @@
 
   <!-- SKILLS -->
   <section id="skills" class="max-w-5xl mx-auto px-6 py-24">
-    <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest">Competências</span>
-    <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-12">Skills técnicas</h2>
+    <span class="text-rose-500 font-semibold text-sm uppercase tracking-widest" data-en="Expertise">Competências</span>
+    <h2 class="text-3xl font-bold text-rose-900 mt-2 mb-12" data-en="Technical skills">Skills técnicas</h2>
 
     <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
 
       <div class="bg-rose-100 rounded-2xl p-6">
-        <h3 class="font-bold text-rose-800 mb-3">Linguagens</h3>
+        <h3 class="font-bold text-rose-800 mb-3" data-en="Languages">Linguagens</h3>
         <p class="text-rose-700 text-sm">Python, C, C++, SQL</p>
       </div>
 
       <div class="bg-rose-100 rounded-2xl p-6">
-        <h3 class="font-bold text-rose-800 mb-3">Dados</h3>
-        <p class="text-rose-700 text-sm">Pandas, Análise de Dados</p>
+        <h3 class="font-bold text-rose-800 mb-3" data-en="Data">Dados</h3>
+        <p class="text-rose-700 text-sm" data-en="Pandas, ETL, PostgreSQL, Data Analysis">Pandas, ETL, PostgreSQL, Análise de Dados</p>
       </div>
 
       <div class="bg-rose-100 rounded-2xl p-6">
-        <h3 class="font-bold text-rose-800 mb-3">Simulação</h3>
-        <p class="text-rose-700 text-sm">SUMO, TraCI</p>
+        <h3 class="font-bold text-rose-800 mb-3" data-en="Generative AI">IA generativa</h3>
+        <p class="text-rose-700 text-sm">LangChain, RAG, embeddings, Gemini</p>
       </div>
 
       <div class="bg-rose-100 rounded-2xl p-6">
-        <h3 class="font-bold text-rose-800 mb-3">Nuvem &amp; Infra</h3>
-        <p class="text-rose-700 text-sm">AWS (S3, EC2), Docker, Apache Airflow</p>
+        <h3 class="font-bold text-rose-800 mb-3" data-en="Cloud &amp; Infra">Nuvem &amp; Infra</h3>
+        <p class="text-rose-700 text-sm">AWS (S3, EC2, SageMaker), Docker, Apache Airflow</p>
       </div>
 
       <div class="bg-rose-100 rounded-2xl p-6">
-        <h3 class="font-bold text-rose-800 mb-3">Ferramentas</h3>
-        <p class="text-rose-700 text-sm">Git, GitHub, Linux</p>
+        <h3 class="font-bold text-rose-800 mb-3" data-en="Tools">Ferramentas</h3>
+        <p class="text-rose-700 text-sm">Git, GitHub, Linux, SUMO, NetworkX</p>
       </div>
 
       <div class="bg-rose-100 rounded-2xl p-6">
-        <h3 class="font-bold text-rose-800 mb-3">Idiomas</h3>
-        <p class="text-rose-700 text-sm">Português (nativo), Inglês (avançado)</p>
+        <h3 class="font-bold text-rose-800 mb-3" data-en="Spoken languages">Idiomas</h3>
+        <p class="text-rose-700 text-sm" data-en="Portuguese (native), English (advanced), German (basic)">Português (nativo), Inglês (avançado), Alemão (básico)</p>
       </div>
 
     </div>
@@ -218,15 +251,15 @@
   <!-- CONTATO -->
   <footer id="contato" class="bg-rose-900 text-rose-50">
     <div class="max-w-5xl mx-auto px-6 py-20 text-center">
-      <h2 class="text-3xl font-bold">Vamos conversar?</h2>
-      <p class="text-rose-200 mt-3 max-w-xl mx-auto">
-        Estou em busca de uma posição de estágio em Engenharia de Dados. Se você quer trocar uma ideia sobre
-        dados, nuvem ou redes veiculares, me chama!
+      <h2 class="text-3xl font-bold" data-en="Let's talk?">Vamos conversar?</h2>
+      <p class="text-rose-200 mt-3 max-w-xl mx-auto" data-en="I'm looking for a junior or trainee role in data engineering, in Brazil or abroad. If you'd like to chat about data, cloud or generative AI, get in touch!">
+        Busco vaga júnior ou trainee em engenharia de dados, no Brasil ou no exterior. Se você quer trocar uma ideia
+        sobre dados, nuvem ou IA generativa, me chama!
       </p>
 
-      <div class="mt-10 flex flex-col md:flex-row justify-center gap-4 md:gap-6 text-sm">
-        <a href="mailto:barbara.rodrigues@aluna.ufop.edu.br" class="bg-rose-800 hover:bg-rose-700 transition px-5 py-3 rounded-full">
-          ✉️ barbara.rodrigues@aluna.ufop.edu.br
+      <div class="mt-10 flex flex-col md:flex-row md:flex-wrap justify-center gap-4 md:gap-6 text-sm">
+        <a href="mailto:barbararodriguescareer@gmail.com" class="bg-rose-800 hover:bg-rose-700 transition px-5 py-3 rounded-full">
+          ✉️ barbararodriguescareer@gmail.com
         </a>
         <a href="tel:+5531920038545" class="bg-rose-800 hover:bg-rose-700 transition px-5 py-3 rounded-full">
           📱 (31) 92003-8545
@@ -234,11 +267,40 @@
         <a href="https://www.linkedin.com/in/barbararodriguesmateus" target="_blank" rel="noopener noreferrer" class="bg-rose-800 hover:bg-rose-700 transition px-5 py-3 rounded-full">
           💼 LinkedIn
         </a>
+        <a href="https://github.com/babsnabarbara" target="_blank" rel="noopener noreferrer" class="bg-rose-800 hover:bg-rose-700 transition px-5 py-3 rounded-full">
+          💻 GitHub
+        </a>
       </div>
 
       <p class="text-rose-300 text-xs mt-12">Ouro Preto, MG · © Bárbara Rodrigues Mateus</p>
     </div>
   </footer>
+
+  <script>
+    // Alterna entre português (texto da página) e inglês (atributos data-en)
+    (function () {
+      var els = document.querySelectorAll('[data-en]');
+      var btn = document.getElementById('lang');
+      els.forEach(function (el) { el.dataset.pt = el.innerHTML; });
+      function set(lang) {
+        els.forEach(function (el) { el.innerHTML = lang === 'en' ? el.dataset.en : el.dataset.pt; });
+        document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+        btn.textContent = lang === 'en' ? 'PT' : 'EN';
+        btn.setAttribute('aria-label', lang === 'en' ? 'Ver em português' : 'View in English');
+      }
+      var saved = null;
+      try { saved = localStorage.getItem('lang'); } catch (e) {}
+      var asked = new URLSearchParams(location.search).get('lang');
+      var auto = (navigator.language || 'pt').toLowerCase().indexOf('pt') === 0 ? 'pt' : 'en';
+      var lang = asked === 'en' || asked === 'pt' ? asked : (saved || auto);
+      set(lang);
+      btn.addEventListener('click', function () {
+        lang = lang === 'en' ? 'pt' : 'en';
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+        set(lang);
+      });
+    })();
+  </script>
 
 </body>
 </html>
